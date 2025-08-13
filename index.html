@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishSense Detector (Enhanced)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PhishSense Detector <span class="tag">(Enhanced)</span></h1>
+        <p>Paste or type the suspicious email content below to check for common phishing indicators. This tool is for educational purposes only and provides a basic client-side analysis.</p>
+
+        <textarea id="emailContent" placeholder="Paste your email content here..."></textarea>
+
+        <div class="user-rules-section">
+            <h2>User-Defined Keywords <span class="info-icon" title="Add your own suspicious words or phrases. Each phrase on a new line.">ℹ️</span></h2>
+            <textarea id="userKeywords" rows="5" placeholder="e.g.,
+urgent action
+win a prize
+claim your gift
+your payment failed"></textarea>
+            <p class="user-rules-info">Each keyword/phrase on a new line.</p>
+        </div>
+
+        <button id="detectButton">Analyze Email</button>
+
+        <div id="results" class="results-box">
+            <h2>Analysis Results:</h2>
+            <div id="confidenceScore" class="confidence-score">
+                <h3>Phishing Risk Score: <span id="scoreValue">0%</span></h3>
+                <div class="score-bar-container">
+                    <div id="scoreBar" class="score-bar"></div>
+                </div>
+                <p id="scoreMessage" class="score-message"></p>
+            </div>
+            <ul id="indicatorList">
+                </ul>
+            <p id="noIndicatorsMessage" class="hidden">No obvious phishing indicators found based on simple checks. Always be cautious and use common sense!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
